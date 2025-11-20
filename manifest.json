@@ -1,0 +1,34 @@
+{
+    "manifest_version": 3,
+    "name": "US People Only - Job Eligibility Checker",
+    "version": "1.0",
+    "description": "Quickly identify job postings with restrictive citizenship, visa, or security clearance requirements",
+    "icons": {
+        "16": "icon16.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://*/*",
+        "http://*/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://*/*",
+                "http://*/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
