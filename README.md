@@ -193,20 +193,71 @@ When reporting bugs, please include:
 
 ## 🔒 Privacy Policy
 
-**This extension does NOT collect any data.**
+**Last Updated:** November 20, 2024
 
-- All text scanning happens locally in your browser
-- No data is sent to external servers
-- No tracking or analytics
-- No user information is stored
+### Data Collection
+**This extension does NOT collect, store, or transmit any personal data.**
 
-See our full [Privacy Policy](PRIVACY.md) for details.
+### What the Extension Does
+- Scans job posting text **locally** in your browser
+- Highlights restrictive keywords on the page
+- All text processing happens entirely on your device
+- No data leaves your computer
+
+### Permissions Explained
+The extension requests broad site access (`https://*/*` and `http://*/*`) to:
+- Work on various job boards (LinkedIn, Indeed, Glassdoor, etc.)
+- Detect job-related websites automatically
+- Highlight text on career pages
+
+**We use these permissions ONLY to:**
+- Read job posting text on career-related pages
+- Insert warning banners and highlights
+- No other data is accessed or collected
+
+### Third-Party Services
+This extension does NOT:
+- Use analytics or tracking
+- Connect to external servers
+- Share data with third parties
+- Store browsing history
+- Access your personal information
+- Track your job search activity
+
+### Open Source
+The complete source code is available on [GitHub](https://github.com/shqiw/us-people-only) for transparency.
+
+### Changes to Privacy Policy
+We will update this policy if our practices change. Check the "Last Updated" date above.
+
+### Contact
+Questions or concerns about privacy?
+- Email: shqiw@gmail.com
+- GitHub Issues: [Submit an issue](https://github.com/shqiw/us-people-only/issues)
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) file for details
+MIT License
 
 Copyright (c) 2024 shqiw
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ## 🙏 Acknowledgments
 
@@ -220,7 +271,6 @@ Special thanks to:
 - **GitHub**: [@shqiw](https://github.com/shqiw)
 - **Email**: shqiw@gmail.com
 - **Issues**: [Submit an issue](https://github.com/shqiw/us-people-only/issues)
-- **Discussions**: Use GitHub Discussions for questions
 
 ---
 
